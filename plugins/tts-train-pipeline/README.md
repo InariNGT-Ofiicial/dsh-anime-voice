@@ -1062,6 +1062,4 @@ test/        smoke / 端到端（`npm test` = smoke，不需要 GPT-SoVITS 环�
 
 ## License
 
-代码尚未指定开放许可证（`package.json` 的 `license` 标为 `UNLICENSED`）。
-本目录不授予再分发权；外部依赖（GPT-SoVITS、MSST、faster-whisper 等）分别遵循其自身许可，
-上游许可不覆盖游戏素材、角色声音与训练得到的权重。
+本插件的原创代码和配套文档采用 [MIT 许可证](LICENSE)。GPT-SoVITS、MSST、faster-whisper 等依赖各自遵循上游许可。游戏和番剧素材、角色声音及模型权重需另行取得授权。
